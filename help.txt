@@ -1,0 +1,48 @@
+my-electro-store/
+│
+├── app/                          # App Router (Next.js 15)
+│   ├── layout.tsx                # Global layout (ThemeProvider, Header, Footer)
+│   ├── page.tsx                  # Home page (product listing)
+│   ├── products/                 # Products routes
+│   │   ├── page.tsx              # All products listing
+│   │   └── [id]/page.tsx         # Product detail page
+│   ├── cart/page.tsx             # Shopping cart
+│   ├── checkout/page.tsx         # Checkout flow
+│   ├── profile/page.tsx          # User profile
+│   ├── orders/page.tsx           # Order history
+│   ├── api/                      # API routes (cart, checkout, etc.)
+│   └── styles/globals.css        # Global styles (Tailwind, dark mode)
+│
+├── components/                   # Reusable components
+│   ├── ui/                       # Shadcn UI components (copied/overridden)
+│   ├── layout/                   # Navbar, Footer, Sidebar, etc.
+│   ├── products/                 # ProductCard, ProductList, RatingStars
+│   ├── cart/                     # CartItem, CartSummary, CartIcon
+│   └── common/                   # Buttons, Modals, Loaders, etc.
+│
+├── lib/                          # Utilities and core logic
+│   ├── api/                      # Data fetching (client or server side)
+│   ├── validators/               # zod or schema validation logic
+│   ├── auth.ts                   # Auth logic (JWT, cookies, etc.)
+│   └── cart.ts                   # Cart state logic
+│
+├── hooks/                        # Custom React hooks (e.g., useCart)
+│
+├── store/                        # Zustand / Redux (if used) or Context Providers
+│
+├── prisma/                       # Prisma schema, seed, migration files
+│
+├── public/                       # Static assets (logos, images)
+│
+├── types/                        # TypeScript types/interfaces
+│
+├── constants/                    # App-wide constants (routes, config)
+│
+├── config/                       # Theme, Tailwind, Shadcn config
+│
+├── .env                          # Environment variables
+├── next.config.js
+├── tailwind.config.js
+├── postcss.config.js
+├── tsconfig.json
+└── package.json

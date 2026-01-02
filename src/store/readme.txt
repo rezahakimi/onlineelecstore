@@ -1,0 +1,1 @@
+If you use Zustand, place store files here

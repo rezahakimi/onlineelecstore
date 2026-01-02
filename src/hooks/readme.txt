@@ -1,0 +1,1 @@
+Custom React hooks for stateful logic, e.g., useCart(), useProductDetails().
